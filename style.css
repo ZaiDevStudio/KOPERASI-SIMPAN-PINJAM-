@@ -1,0 +1,108 @@
+:root {
+    --primary-blue: #1976d2;
+    --dark-blue: #0d47a1;
+    --light-green: #e8f5e9;
+    --white: #ffffff;
+    --text-dark: #333;
+    --shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--light-green);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: var(--shadow);
+}
+
+.hamburger { font-size: 24px; cursor: pointer; margin-right: 15px; }
+.logo-area { display: flex; align-items: center; }
+.logo-area img { height: 40px; margin-right: 10px; background: white; border-radius: 50%; }
+.logo-area h1 { font-size: 18px; font-weight: 600; }
+
+/* Sidebar */
+.sidebar {
+    height: 100%; width: 0; position: fixed; z-index: 2000; top: 0; left: 0;
+    background-color: var(--dark-blue); overflow-x: hidden; transition: 0.3s;
+    padding-top: 60px; box-shadow: 2px 0 5px rgba(0,0,0,0.5);
+}
+.sidebar a {
+    padding: 10px 20px; text-decoration: none; font-size: 16px; color: #f1f1f1;
+    display: block; transition: 0.3s; border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.sidebar a:hover { background-color: var(--primary-blue); padding-left: 25px; }
+.closebtn { position: absolute; top: 10px; right: 20px; font-size: 36px; margin-left: 50px; }
+#overlay { display: none; position: fixed; width: 100%; height: 100%; top: 0; left: 0; background-color: rgba(0,0,0,0.5); z-index: 1500; }
+
+/* Content */
+.container { padding: 20px; flex: 1; max-width: 800px; margin: 0 auto; width: 100%; }
+h2 { color: var(--primary-blue); margin-bottom: 20px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 5px; }
+
+/* Forms & Inputs */
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: 600; color: var(--dark-blue); }
+input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 16px; }
+input:focus { outline: none; border-color: var(--primary-blue); }
+.btn { background-color: var(--primary-blue); color: white; padding: 12px 20px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; width: 100%; margin-top: 10px; }
+.btn:hover { background-color: var(--dark-blue); }
+.btn-danger { background-color: #d32f2f; color: white; border:none; border-radius:5px; cursor:pointer;}
+
+/* Tables */
+.table-responsive { overflow-x: auto; background: white; border-radius: 8px; box-shadow: var(--shadow); }
+table { width: 100%; border-collapse: collapse; min-width: 600px; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid #ddd; }
+th { background-color: var(--primary-blue); color: white; }
+tr:hover {background-color: #f5f5f5;}
+
+/* Cards */
+.card { background: white; border-radius: 10px; padding: 15px; margin-bottom: 15px; box-shadow: var(--shadow); border-left: 5px solid var(--primary-blue); }
+.status-badge { padding: 4px 8px; border-radius: 4px; font-size: 12px; color: white; font-weight: bold; }
+.lunas { background-color: #2e7d32; } .belum { background-color: #c62828; }
+
+/* Footer */
+footer { background-color: var(--dark-blue); color: white; text-align: center; padding: 15px; margin-top: auto; font-size: 14px; }
+
+/* --- STYLE KHUSUS KWITANSI --- */
+.kwitansi-wrapper { margin-bottom: 30px; display: flex; flex-direction: column; align-items: center; }
+.kwitansi-card {
+    background: #fff; border: 2px solid #333; padding: 20px; width: 100%; max-width: 400px;
+    position: relative; box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-image: radial-gradient(#ddd 1px, transparent 1px); background-size: 20px 20px;
+}
+.k-header { text-align: center; border-bottom: 2px dashed #333; padding-bottom: 10px; margin-bottom: 15px; }
+.k-header h3 { margin: 0; color: var(--dark-blue); text-transform: uppercase; }
+.k-header p { font-size: 12px; margin: 0; }
+.k-body table { width: 100%; border: none; min-width: unset; }
+.k-body td { border: none; padding: 5px 0; font-size: 14px; vertical-align: top; }
+.k-total {
+    background: #e8f5e9; padding: 10px; text-align: center; border: 2px solid #333;
+    margin: 15px 0; font-weight: bold; font-size: 18px; color: var(--dark-blue);
+}
+.k-footer { display: flex; justify-content: space-between; margin-top: 20px; font-size: 12px; text-align: center; }
+.ttd-area { height: 50px; }
+.btn-download {
+    background-color: #4caf50; color: white; border: none; padding: 10px 20px; border-radius: 20px;
+    margin-top: 10px; cursor: pointer; font-size: 14px; display: flex; align-items: center; gap: 5px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+.btn-download:hover { background-color: #388e3c; }

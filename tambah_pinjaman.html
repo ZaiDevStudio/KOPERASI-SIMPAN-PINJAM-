@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Pinjaman</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay"></div>
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" id="closeBtn" class="closebtn">&times;</a>
+        <a href="index.html">Data Nasabah</a>
+        <a href="tambah_nasabah.html">Tambah Nasabah</a>
+        <a href="tambah_pinjaman.html">Tambah Pinjaman</a>
+        <a href="pinjaman.html">Data Pinjaman</a>
+        <a href="pembayaran.html">Pembayaran</a>
+        <a href="tabungan.html">Tabungan Nasabah</a>
+        <a href="saldo.html">Rekapan Saldo</a>
+        <a href="bukti.html">Bukti Pembayaran</a>
+    </div>
+    <header><div class="hamburger" id="hamburger">&#9776;</div><div class="logo-area"><img src="KSP.png"><h1>KSP ONLINE</h1></div></header>
+
+    <div class="container">
+        <h2>Form Pengajuan Pinjaman</h2>
+        <form id="formPinjaman">
+            <div class="form-group"><label>Tanggal</label><input type="date" id="tanggal" required></div>
+            <div class="form-group"><label>Nama Nasabah</label><select id="namaNasabah" required><option value="">Pilih Nasabah</option></select></div>
+            <div class="form-group"><label>Pinjaman Ke-</label><input type="number" id="pinjamanKe" value="1"></div>
+            
+            <div class="form-group"><label>Pinjaman Pokok (Rp)</label><input type="number" id="pokok" required></div>
+            
+            <div style="display:flex; gap:10px;">
+                <div class="form-group" style="flex:1"><label>Jasa (%)</label><input type="number" id="jasaPersen" value="20"></div>
+                <div class="form-group" style="flex:1"><label>Tabungan (%)</label><input type="number" id="tabunganPersen" value="0"></div>
+                <div class="form-group" style="flex:1"><label>Admin (%)</label><input type="number" id="adminPersen" value="5"></div>
+            </div>
+
+            <div class="form-group"><label>Total Jumlah Dibayar (Otomatis)</label><input type="text" id="totalBayar" readonly style="background:#eee"></div>
+            
+            <div class="form-group">
+                <label>Jenis Cicilan</label>
+                <select id="cicilanType">
+                    <option value="Harian">Harian</option>
+                    <option value="Mingguan">Mingguan</option>
+                    <option value="Bulanan">Bulanan</option>
+                </select>
+            </div>
+
+            <div class="form-group"><label>Jumlah Angsuran (x)</label><input type="number" id="jumlahAngsuran" value="10"></div>
+            <div class="form-group"><label>Nominal Cicilan (Otomatis)</label><input type="text" id="nominalCicilan" readonly style="background:#eee; font-weight:bold; color:blue"></div>
+            
+            <div class="form-group"><label>Uang Diterima Nasabah (Bersih)</label><input type="text" id="uangDiterima" readonly style="background:#dcedc8; font-weight:bold;"></div>
+            <input type="hidden" id="tabunganNominal">
+
+            <button type="submit" class="btn">Proses Pinjaman</button>
+        </form>
+    </div>
+    <footer>&copy; 2025 Koperasi Simpan Pinjam. Developer Y. Zai, A.Md.Kom</footer>
+    <script src="script.js"></script>
+</body>
+</html>

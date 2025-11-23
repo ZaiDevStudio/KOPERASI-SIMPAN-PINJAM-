@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bukti Pembayaran - KSP Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="KSP.png" type="image/png">
+</head>
+<body>
+    <div id="overlay"></div>
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" id="closeBtn" class="closebtn">&times;</a>
+        <a href="index.html">Data Nasabah</a>
+        <a href="tambah_nasabah.html">Tambah Nasabah</a>
+        <a href="tambah_pinjaman.html">Tambah Pinjaman</a>
+        <a href="pinjaman.html">Data Pinjaman</a>
+        <a href="pembayaran.html">Pembayaran</a>
+        <a href="tabungan.html">Tabungan Nasabah</a>
+        <a href="saldo.html">Rekapan Saldo</a>
+        <a href="bukti.html">Bukti Pembayaran</a>
+    </div>
+    <header>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <div class="logo-area"><img src="KSP.png"><h1>KSP ONLINE - KWITANSI</h1></div>
+    </header>
+    <div class="container">
+        <h2>Arsip Kwitansi Pembayaran</h2>
+        <div class="search-box"><input type="text" id="searchBukti" placeholder="Cari nama nasabah..."></div>
+        <div id="containerBukti"><p style="text-align: center; color: #888;">Memuat data...</p></div>
+    </div>
+    <footer>&copy; 2025 Koperasi Simpan Pinjam. Developer Y. Zai, A.Md.Kom</footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

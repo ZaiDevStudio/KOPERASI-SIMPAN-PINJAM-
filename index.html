@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Nasabah - KSP Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="KSP.png" type="image/png">
+</head>
+<body>
+    <div id="overlay"></div>
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" id="closeBtn" class="closebtn">&times;</a>
+        <a href="index.html">Data Nasabah</a>
+        <a href="tambah_nasabah.html">Tambah Nasabah</a>
+        <a href="tambah_pinjaman.html">Tambah Pinjaman</a>
+        <a href="pinjaman.html">Data Pinjaman</a>
+        <a href="pembayaran.html">Pembayaran</a>
+        <a href="tabungan.html">Tabungan Nasabah</a>
+        <a href="saldo.html">Rekapan Saldo</a>
+        <a href="bukti.html">Bukti Pembayaran</a>
+    </div>
+
+    <header>
+        <div class="hamburger" id="hamburger">&#9776;</div>
+        <div class="logo-area">
+            <img src="KSP.png" alt="Logo">
+            <h1>CATATAN KOPERASI SIMPAN PINJAM BERBASIS ONLINE</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Data Nasabah</h2>
+        <div class="search-box">
+            <input type="text" id="searchNasabah" placeholder="Cari nama nasabah...">
+        </div>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama</th>
+                        <th>Usaha</th>
+                        <th>No HP</th>
+                        <th>Alamat</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelNasabahBody">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Koperasi Simpan Pinjam. Developer Y. Zai, A.Md.Kom
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

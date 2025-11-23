@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekapan Saldo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay"></div>
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" id="closeBtn" class="closebtn">&times;</a>
+        <a href="index.html">Data Nasabah</a>
+        <a href="tambah_nasabah.html">Tambah Nasabah</a>
+        <a href="tambah_pinjaman.html">Tambah Pinjaman</a>
+        <a href="pinjaman.html">Data Pinjaman</a>
+        <a href="pembayaran.html">Pembayaran</a>
+        <a href="tabungan.html">Tabungan Nasabah</a>
+        <a href="saldo.html">Rekapan Saldo</a>
+        <a href="bukti.html">Bukti Pembayaran</a>
+    </div>
+    <header><div class="hamburger" id="hamburger">&#9776;</div><div class="logo-area"><img src="KSP.png"><h1>KSP ONLINE</h1></div></header>
+
+    <div class="container">
+        <h2>Rekapan Keuangan</h2>
+        <div class="card">
+            <h3>Total Pinjaman (Piutang Kotor)</h3>
+            <p style="font-size:24px; color:var(--primary-blue)" id="totalPinjaman">Rp 0</p>
+        </div>
+        <div class="card">
+            <h3>Total Sudah Dibayar (Masuk Khas)</h3>
+            <p style="font-size:24px; color:green" id="totalDibayar">Rp 0</p>
+        </div>
+        <div class="card">
+            <h3>Sisa Tagihan (Belum Dibayar)</h3>
+            <p style="font-size:24px; color:red" id="sisaTagihan">Rp 0</p>
+        </div>
+        <div class="card">
+            <h3>Total Tabungan Nasabah</h3>
+            <p style="font-size:24px; color:orange" id="totalTabungan">Rp 0</p>
+        </div>
+    </div>
+    <footer>&copy; 2025 Koperasi Simpan Pinjam. Developer Y. Zai, A.Md.Kom</footer>
+    <script src="script.js"></script>
+</body>
+</html>
